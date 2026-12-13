@@ -8,8 +8,8 @@ license: CC-BY-4.0
 authors:
   - family-names: "Швець"
     given-names: "Юлій"
-    # orcid: "https://orcid.org/0009-0004-3236-5124"
-# doi: "10.5281/zenodo.XXXXXXX"
+    orcid: "https://orcid.org/0009-0004-3236-5124"
+doi: "10.5281/zenodo.25153558"
 keywords:
   - "профільна середня освіта"
   - "вибірковий освітній компонент"
